@@ -1,0 +1,15 @@
+<div class="body">
+<div class="item">
+@for (c of Colors;track $index){
+    <div class="color circ" (click)="setColor(c)">{{c}}</div>
+}
+</div>
+<div class="palet">
+@for (c of guess.colors;track $index){
+    <div class="color guess"(click)="changeColor($index)" [class.selected]="$index==index">{{c}}</div>
+}
+</div>
+@if(guess.colors.length==4){
+<button (click)="addGuess()">Guess!</button>
+}
+</div>

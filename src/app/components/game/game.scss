@@ -1,0 +1,27 @@
+.body{
+    padding: 10px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+#image{
+    top: 0;
+    align-self: center;
+    background-image: url("../../../../public/bulls&cows.png");
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 20vh;    
+}
+
+app-memory{
+    position: relative;
+}
+
+#background-video {
+    width: 100vw;
+}
+
+.dis{
+    display: none;
+}

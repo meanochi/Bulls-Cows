@@ -1,0 +1,30 @@
+.body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.color{
+    font-size: 2rem;
+    cursor: pointer;
+}
+
+.selected{
+    font-size: 2.5rem;
+}
+
+.palet{
+    display: flex;
+}
+
+.item{
+    position: relative;
+    right: 0;
+    margin: auto;
+}
+.circ:hover{
+    font-size: 2.3rem;
+    transition: all 0.3s ease;
+}
+ .guess{
+    position: relative;
+ }
